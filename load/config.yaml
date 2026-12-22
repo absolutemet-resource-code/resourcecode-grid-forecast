@@ -1,0 +1,44 @@
+# Odisha load forecast, track A: state daily peak demand (P0).
+# Target: SLDC Odisha evening peak demand (MW) for each day.
+# Forecast is made on the morning of day D for day D+1. At that time the SLDC report of D is out:
+# it has the evening peak of D-1 and the morning peak of D. Nothing newer may be used.
+
+splits:                      # from the load brief; test stays untouched until the final report
+  train: ["2018-06-01", "2023-12-31"]
+  val:   ["2024-01-01", "2024-12-31"]
+  test:  ["2025-01-01", "2026-12-31"]
+
+# Abnormal periods left out of training (marked, not deleted).
+# COVID lockdown dates are approximate: please check against Odisha government orders.
+abnormal_periods:
+  - ["2020-03-22", "2020-06-30", "COVID-19 lockdown and unlock-1 (approximate)"]
+  - ["2021-05-05", "2021-06-16", "COVID-19 second-wave lockdown, Odisha (approximate)"]
+
+# Weather stations (NOAA GSOD copy of IMD SYNOP) standing for the main load centres.
+# Equal weights in P0; population weights are tested in the factor study (P1).
+stations:
+  bhubaneswar_cuttack: "42971099999"
+  berhampur_gopalpur:  "43049099999"
+  rourkela_jharsuguda: "42886099999"   # Rourkela station only reports from Nov 2023
+  sambalpur:           "42883099999"
+  balasore:            "42895099999"
+  puri:                "43053099999"
+
+cooling_base_c: 28           # cooling-degree base temperature
+sun_location: [20.27, 85.84] # Bhubaneswar, for sunrise/sunset
+
+# Cleaning: peaks outside this range are treated as reporting errors.
+valid_peak_mw: [1500, 12000]
+spike_ratio: 0.35            # also an error if it differs from the 15-day median by more than 35%
+
+lightgbm:
+  n_estimators: 2000
+  learning_rate: 0.02
+  num_leaves: 15
+  min_child_samples: 20
+  subsample: 0.8
+  subsample_freq: 1
+  colsample_bytree: 0.8
+  reg_lambda: 1.0
+  early_stopping_rounds: 200
+  seed: 42

@@ -1,0 +1,15 @@
+# Data steps (M1-M2) and the IMD/SLDC collector. Training packages (PyTorch etc.) are added at M3.
+numpy
+pandas
+pyarrow
+requests
+pyyaml
+xarray
+scipy
+matplotlib
+tabulate
+global-land-mask
+imdlib
+pypdf
+openpyxl
+xlrd

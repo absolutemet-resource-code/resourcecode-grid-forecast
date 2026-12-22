@@ -1,0 +1,94 @@
+# Government and open sources the collector watches.
+#
+# type "fixed"   : one URL that the publisher overwrites (same file name every day).
+#                  We fetch it every run and keep a copy only when its content changed.
+# type "listing" : a page that lists many dated files. We download every file not yet stored.
+#
+# every_hours : do not check this source more often than this.
+# parser      : how to turn the file into a table (see collect/parsers.py); "text" = keep searchable text only.
+#
+# All sources below were checked on 2026-12-20: they allow automated access (robots.txt) and are free.
+
+user_agent: "OdishaWeatherDataCollector/1.0 (non-commercial research)"
+pause_seconds: 2.0          # wait between downloads, to be gentle with government servers
+timeout_seconds: 120
+
+sources:
+  # ---- IMD Meteorological Centre Bhubaneswar (overwritten daily or several times a day) ----
+  - {id: imd_bbsr_temprain,  type: fixed, every_hours: 6,  parser: imd_temprain,
+     url: "https://mausam.imd.gov.in/bhubaneswar/mcdata/temprain.pdf",
+     about: "Observed max/min temperature, RH and 24 h rain at ~39 Odisha stations (0830 IST)"}
+  - {id: imd_bbsr_district,  type: fixed, every_hours: 6,  parser: text,
+     url: "https://mausam.imd.gov.in/bhubaneswar/mcdata/District.pdf",
+     about: "District-level 7-day weather forecast for Odisha"}
+  - {id: imd_bbsr_district_warning, type: fixed, every_hours: 6, parser: text,
+     url: "https://mausam.imd.gov.in/bhubaneswar/mcdata/DistrictGR.pdf",
+     about: "District-level 5-day warnings (colour coded)"}
+  - {id: imd_bbsr_daily,     type: fixed, every_hours: 6,  parser: text,
+     url: "https://mausam.imd.gov.in/bhubaneswar/mcdata/daily.pdf",
+     about: "Daily weather report, Odisha"}
+  - {id: imd_bbsr_midday,    type: fixed, every_hours: 6,  parser: text,
+     url: "https://mausam.imd.gov.in/bhubaneswar/mcdata/midday.pdf",
+     about: "Midday bulletin, Odisha"}
+  - {id: imd_bbsr_evening,   type: fixed, every_hours: 6,  parser: text,
+     url: "https://mausam.imd.gov.in/bhubaneswar/mcdata/Evening.pdf",
+     about: "Evening bulletin, Odisha"}
+  - {id: imd_bbsr_special,   type: fixed, every_hours: 6,  parser: text,
+     url: "https://mausam.imd.gov.in/bhubaneswar/mcdata/special.pdf",
+     about: "Special bulletin (cyclone, heat wave, heavy rain)"}
+  - {id: imd_bbsr_pressrelease, type: fixed, every_hours: 6, parser: text,
+     url: "https://mausam.imd.gov.in/bhubaneswar/mcdata/pressrelease.pdf",
+     about: "Press release, MC Bhubaneswar"}
+  - {id: imd_bbsr_coastal,   type: fixed, every_hours: 12, parser: text,
+     url: "https://mausam.imd.gov.in/bhubaneswar/mcdata/coastal.pdf",
+     about: "Coastal weather bulletin"}
+  - {id: imd_bbsr_rfnormal,  type: fixed, every_hours: 24, parser: text,
+     url: "https://mausam.imd.gov.in/bhubaneswar/mcdata/rfnormal.pdf",
+     about: "District rainfall vs normal"}
+  - {id: imd_bbsr_extended,  type: fixed, every_hours: 24, parser: text,
+     url: "https://mausam.imd.gov.in/bhubaneswar/mcdata/extended.pdf",
+     about: "Odisha weather of past week + outlook for next two weeks (issued Thursdays)"}
+  - {id: imd_bbsr_seasonal,  type: fixed, every_hours: 72, parser: text,
+     url: "https://mausam.imd.gov.in/bhubaneswar/mcdata/seasonal.pdf",
+     about: "Seasonal outlook, Odisha"}
+
+  # ---- IMD agriculture ----
+  - {id: imd_agromet_odisha, type: fixed, every_hours: 24, parser: text,
+     url: "https://mausam.imd.gov.in/imd_latest/contents/agromet/agromet-data/state/current/english-pdf/Odisha.pdf",
+     about: "Agromet advisory for Odisha farmers (crops, sowing, irrigation, pests). Often empty: see PNG below"}
+  - {id: imd_agromet_odisha_png, type: fixed, every_hours: 24, parser: none,
+     url: "https://mausam.imd.gov.in/imd_latest/contents/agromet/agromet-data/state/current/english-png/Odisha.png",
+     about: "Same Odisha agromet advisory as an image (kept as picture; text needs OCR)"}
+  - {id: imd_agromet_national_erfs, type: fixed, every_hours: 72, parser: text,
+     url: "https://mausam.imd.gov.in/imd_latest/contents/agromet/agromet-data/national/ERFS-pdf/National_ERFS.pdf",
+     about: "National extended-range agromet advisory"}
+
+  # ---- IMD national ----
+  - {id: imd_extended_range, type: fixed, every_hours: 24, parser: text,
+     url: "https://internal.imd.gov.in/section/nhac/dynamic/extended.pdf",
+     about: "All-India extended range forecast, week 1 and week 2 (issued Thursdays)"}
+  # Switched off 2026-12-20: the page lists the PDFs but every PDF link returns 404 (broken on IMD's side).
+  # Odisha press releases still arrive through imd_bbsr_pressrelease above. Set enabled: true to retry.
+  - {id: imd_press_releases, type: listing, every_hours: 12, parser: text, enabled: false,
+     url: "https://internal.imd.gov.in/pages/press_release_mausam.php",
+     link_pattern: "press_release/(\\d{8})_pr_\\d+\\.pdf",
+     base_url: "https://internal.imd.gov.in/",
+     since: "2026-12-01", max_new_per_run: 40,
+     about: "All IMD national press releases (cyclones, heat waves, monsoon)"}
+
+  # ---- Odisha power system (for the load forecast) ----
+  - {id: sldc_grid_status,   type: listing, every_hours: 12, parser: sldc_grid_status,
+     url: "https://sldcorissa.org.in/report/grid-status-report/",
+     link_pattern: "https://sldcorissa\\.org\\.in/console_2/uploads/documents/Report/Grid-Status-Report/Report_Grid-Status-Report_(\\d{4}-\\d{2}-\\d{2})[^'\"]*\\.(?:xlsx?|XLSX?)",
+     since: "2018-06-01", max_new_per_run: 200,
+     about: "SLDC Odisha daily grid status: peak demand, generation, import, frequency, reservoir levels"}
+  - {id: sldc_power_status,  type: listing, every_hours: 12, parser: none,
+     url: "https://sldcorissa.org.in/report/power-status-report/",
+     link_pattern: "https://sldcorissa\\.org\\.in/console_2/uploads/documents/Report/Power-Status-Report/Report_Power-Status-Report_(\\d{4}-\\d{2}-\\d{2})[^'\"]*\\.(?:xlsx?|XLSX?)",
+     since: "2025-01-01", max_new_per_run: 200,
+     about: "SLDC Odisha daily power status report (stored, parser added at load-forecast step P0)"}
+
+  # ---- Cyclones ----
+  - {id: ibtracs_north_indian, type: fixed, every_hours: 168, parser: ibtracs,
+     url: "https://www.ncei.noaa.gov/data/international-best-track-archive-for-climate-stewardship-ibtracs/v04r01/access/csv/ibtracs.NI.list.v04r01.csv",
+     about: "Best tracks of all North Indian Ocean cyclones and depressions (NOAA IBTrACS, includes RSMC New Delhi)"}

@@ -1,0 +1,44 @@
+{
+  "probe_point": [
+    20.25,
+    85.75
+  ],
+  "endpoint": "free endpoint (no key set; tiny probes only)",
+  "models": [
+    {
+      "model": "ecmwf_ifs",
+      "previous_runs_lead1": "2025-10-01",
+      "previous_runs_lead7": "2025-10-07",
+      "historical_forecast": "2016-12-31"
+    },
+    {
+      "model": "ecmwf_ifs025",
+      "previous_runs_lead1": "2024-02-04",
+      "previous_runs_lead7": "2024-02-10",
+      "historical_forecast": "2024-02-03"
+    },
+    {
+      "model": "icon_global",
+      "previous_runs_lead1": "2024-01-19",
+      "previous_runs_lead7": "no data",
+      "historical_forecast": "2022-11-16"
+    },
+    {
+      "model": "gfs_global",
+      "previous_runs_lead1": "2021-03-24",
+      "previous_runs_lead7": "2021-03-30",
+      "historical_forecast": "2021-03-23"
+    },
+    {
+      "model": "ukmo_global_deterministic_10km",
+      "previous_runs_lead1": "2024-10-27",
+      "previous_runs_lead7": "no data",
+      "historical_forecast": "2022-03-01"
+    }
+  ],
+  "common_period": {
+    "start": "2025-10-07",
+    "end": "2026-12-17"
+  },
+  "n_stations": 36
+}

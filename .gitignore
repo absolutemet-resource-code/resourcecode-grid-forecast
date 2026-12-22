@@ -1,0 +1,31 @@
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Downloaded and built data (large, re-creatable with the scripts)
+data/cache/
+data/store/
+data/collected/raw/
+data/collected/*.log
+*.tmp
+
+# Hackathon feeder data: its terms forbid putting it in any public repository
+data/statement_1/
+
+# Secrets: never commit keys
+.env
+*.key
+
+# Dashboard: local database, cleaned series, forecasts, uploads; builds
+dashboard/backend/var/
+dashboard/frontend/node_modules/
+dashboard/frontend/dist/
+dashboard/.env
+
+.cache.sqlite
+
+.cache.sqlite
+
+# TPCODL charts and forecasts made from the hackathon data: not for a public repo
+reports/load/load15_*

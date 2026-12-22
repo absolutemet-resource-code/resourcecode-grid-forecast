@@ -1,0 +1,13 @@
+# Keep data, secrets and local builds out of the image. Data is mounted at run time.
+.venv
+**/__pycache__
+**/*.pyc
+data
+dashboard/backend/var
+dashboard/frontend/node_modules
+dashboard/frontend/dist
+.env
+**/.env
+*.key
+reports
+ai_models

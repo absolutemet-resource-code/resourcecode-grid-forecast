@@ -1,0 +1,42 @@
+# Odisha Grid Forecasting System
+#   cp .env.example .env   (then fill in the values)
+#   docker compose up -d --build
+#   docker compose exec api python -m app.cli all            # ingest + train + alerts
+#   docker compose exec api python -m app.cli create-admin
+# Open http://localhost:8000 (put HTTPS in front before others use it).
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ogfs
+      POSTGRES_USER: ogfs
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ogfs -d ogfs"]
+      interval: 5s
+      retries: 20
+
+  api:
+    build:
+      context: ..
+      dockerfile: dashboard/Dockerfile
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql+psycopg://ogfs:${POSTGRES_PASSWORD}@db:5432/ogfs
+    volumes:
+      # the project's data folder: statement_1 (read only by the app) and data/store (pipeline outputs)
+      - ../data:/app/data
+      - ogfs_var:/var/ogfs
+    ports:
+      - "127.0.0.1:8000:8000"
+
+volumes:
+  pgdata:
+  ogfs_var:

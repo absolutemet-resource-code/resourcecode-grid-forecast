@@ -1,0 +1,120 @@
+date,weekday,name,type,likely_load_effect
+2026-01-06,Tue,Guru Gobind Singh Birthday,optional,small effect
+2026-01-10,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2026-01-14,Wed,Makar Sankranti,public,winter festival
+2026-01-23,Fri,Netaji Subhas Chandra Bose Jayanti / Vir Surendra Sai Jayanti / Basanta Panchami,public,"offices shut, day load down"
+2026-01-24,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2026-01-26,Mon,Republic Day,public,"offices shut, day load down"
+2026-02-14,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2026-02-28,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2026-03-03,Tue,Dola Purnima,public,"offices shut, day load down"
+2026-03-04,Wed,Holi,public,day load down
+2026-03-14,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2026-03-17,Tue,Shab-e-Qadr,optional,small effect
+2026-03-21,Sat,Id-ul-Fitr,public,"offices shut, day load down"
+2026-03-27,Fri,Shree Ram Navami,public,"offices shut, day load down"
+2026-03-28,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2026-04-01,Wed,Utkal Divas,public,"offices shut, day load down"
+2026-04-03,Fri,Good Friday,public,"offices shut, day load down"
+2026-04-04,Sat,Easter Saturday,optional,small effect
+2026-04-11,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2026-04-14,Tue,Maha Bishuba Sankranti (Pana Sankranti) / Dr B.R. Ambedkar Jayanti,public,"offices shut, day load down"
+2026-04-25,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2026-05-01,Fri,Buddha Purnima / Pandit Raghunath Murmu birthday,public,"offices shut, day load down"
+2026-05-09,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2026-05-16,Sat,Sabitri Amabasya,public,"offices shut, day load down"
+2026-05-22,Fri,Raja Ram Mohan Roy Birthday,optional,"3-day rest, shops shut, day load down"
+2026-05-23,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2026-05-27,Wed,Id-ul-Zuha,public,"offices shut, day load down"
+2026-06-13,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2026-06-15,Mon,Raja Sankranti,public,"3-day rest, shops shut, day load down"
+2026-06-26,Fri,Muharram,public,"offices shut, day load down"
+2026-06-27,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2026-07-11,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2026-07-16,Thu,Ratha Yatra,public,"Puri crowd load up, rest of state day load down"
+2026-07-24,Fri,Bahuda Yatra,optional,small effect
+2026-07-25,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2026-08-08,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2026-08-15,Sat,Independence Day,public,"offices shut, day load down"
+2026-08-20,Thu,Brahmo Samaj Foundation Day,optional,small effect
+2026-08-22,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2026-08-26,Wed,Birthday of Prophet Mohammad,public,"offices shut, day load down"
+2026-08-27,Thu,Jhulana Purnima,public,"offices shut, day load down"
+2026-09-04,Fri,Janmashtami,public,"offices shut, day load down"
+2026-09-12,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2026-09-14,Mon,Ganesh Puja,public,pandal lighting at night
+2026-09-15,Tue,Nuakhai,public,"western Odisha shut, day load down"
+2026-09-16,Wed,Day following Nuakhai,public,"western Odisha shut, day load down"
+2026-09-26,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2026-10-02,Fri,Gandhi Jayanti,public,"offices shut, day load down"
+2026-10-10,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2026-10-17,Sat,Maha Saptami,public,puja lighting up at night
+2026-10-19,Mon,Maha Navami,public,puja lighting up at night
+2026-10-20,Tue,Vijaya Dashami,public,"puja lighting, day offices shut"
+2026-10-24,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2026-11-14,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2026-11-18,Wed,Anla Nabami,optional,small effect
+2026-11-24,Tue,Rasa Purnima,public,"offices shut, day load down"
+2026-11-28,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2026-12-01,Tue,Prathamastami,optional,small effect
+2026-12-12,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2026-12-24,Thu,Christmas Eve,optional,small effect
+2026-12-25,Fri,Christmas,public,"offices shut, day load down"
+2026-12-26,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2027-01-09,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2027-01-14,Thu,Makar Sankranti,public,winter festival
+2027-01-15,Fri,Guru Gobind Singh Birthday,optional,small effect
+2027-01-23,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2027-01-26,Tue,Republic Day,public,"offices shut, day load down"
+2027-02-11,Thu,Basanta Panchami,public,"offices shut, day load down"
+2027-02-13,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2027-02-27,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2027-03-06,Sat,Maha Shivaratri,public,"offices shut, day load down"
+2027-03-10,Wed,Id-ul-Fitr,public,"offices shut, day load down"
+2027-03-13,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2027-03-22,Mon,Dola Purnima,public,"offices shut, day load down"
+2027-03-23,Tue,Holi,public,day load down
+2027-03-26,Fri,Good Friday,public,"offices shut, day load down"
+2027-03-27,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2027-04-01,Thu,Utkal Divas,public,"offices shut, day load down"
+2027-04-10,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2027-04-14,Wed,Maha Bishuba Sankranti (Pana Sankranti) / Dr B.R. Ambedkar Jayanti,public,"offices shut, day load down"
+2027-04-15,Thu,Shree Ram Navami,public,"offices shut, day load down"
+2027-04-24,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2027-05-08,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2027-05-17,Mon,Id-ul-Zuha,public,"offices shut, day load down"
+2027-05-20,Thu,Buddha Purnima / Pandit Raghunath Murmu birthday,public,"offices shut, day load down"
+2027-05-22,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2027-06-04,Fri,Sabitri Amabasya,public,"offices shut, day load down"
+2027-06-12,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2027-06-14,Mon,Pahili Raja,public,"3-day rest, shops shut, day load down"
+2027-06-15,Tue,Raja Sankranti,public,"3-day rest, shops shut, day load down"
+2027-06-16,Wed,Muharram,public,"offices shut, day load down"
+2027-06-26,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2027-07-05,Mon,Ratha Yatra,public,"Puri crowd load up, rest of state day load down"
+2027-07-10,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2027-07-13,Tue,Bahuda Yatra,optional,small effect
+2027-07-24,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2027-08-14,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2027-08-17,Tue,Jhulana Purnima,public,"offices shut, day load down"
+2027-08-20,Fri,Brahmo Samaj Foundation Day,optional,small effect
+2027-08-24,Tue,Janmashtami,public,"offices shut, day load down"
+2027-08-28,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2027-09-04,Sat,Ganesh Puja,public,pandal lighting at night
+2027-09-06,Mon,Day following Nuakhai,public,"western Odisha shut, day load down"
+2027-09-11,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2027-09-25,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2027-09-30,Thu,Mahalaya,public,"offices shut, day load down"
+2027-10-02,Sat,Gandhi Jayanti,public,"offices shut, day load down"
+2027-10-06,Wed,Maha Saptami,public,puja lighting up at night
+2027-10-07,Thu,Maha Ashtami,public,puja lighting up at night
+2027-10-08,Fri,Maha Navami,public,puja lighting up at night
+2027-10-09,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2027-10-15,Fri,Kumar Purnima,public,evening events
+2027-10-23,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2027-10-29,Fri,Diwali,public,evening lighting up
+2027-11-13,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2027-11-27,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2027-12-11,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
+2027-12-24,Fri,Christmas Eve,optional,small effect
+2027-12-25,Sat,2nd/4th Saturday (state govt offices shut),govt_saturday,"offices shut, day load down"
